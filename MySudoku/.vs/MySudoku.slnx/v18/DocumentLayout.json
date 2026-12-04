@@ -1,26 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\",
+  "WorkspaceRootPath": "D:\\CodeNoAI\\Sudoku\\MySudoku\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Board.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MySudoku\\Board.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Board.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|solutionrelative:MySudoku\\Board.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Play.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MySudoku\\Play.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\MySudoku.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|solutionrelative:MySudoku\\MySudoku.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MySudoku\\Play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|solutionrelative:MySudoku\\Play.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MySudoku\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|solutionrelative:MySudoku\\Board.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\MySudoku.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MySudoku\\MySudoku.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Play.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{368879B6-DA68-4E07-BD91-8927101EA86B}|MySudoku\\MySudoku.vcxproj|solutionrelative:MySudoku\\Play.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,68 +30,72 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Play.h",
-              "DocumentMoniker": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Play.h",
-              "RelativeDocumentMoniker": "MySudoku\\Play.h",
-              "ToolTip": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Play.h",
-              "RelativeToolTip": "MySudoku\\Play.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Board.h",
+              "DocumentMoniker": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Board.h",
+              "RelativeDocumentMoniker": "MySudoku\\Board.h",
+              "ToolTip": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Board.h",
+              "RelativeToolTip": "MySudoku\\Board.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-04T08:59:29.003Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Play.cpp",
-              "DocumentMoniker": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Play.cpp",
-              "RelativeDocumentMoniker": "MySudoku\\Play.cpp",
-              "ToolTip": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Play.cpp",
-              "RelativeToolTip": "MySudoku\\Play.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-04T09:00:21.236Z"
+              "WhenOpened": "2026-12-02T01:25:30.934Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Board.cpp",
-              "DocumentMoniker": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Board.cpp",
+              "DocumentMoniker": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Board.cpp",
               "RelativeDocumentMoniker": "MySudoku\\Board.cpp",
-              "ToolTip": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Board.cpp",
+              "ToolTip": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Board.cpp",
               "RelativeToolTip": "MySudoku\\Board.cpp",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAHMAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-12-02T01:28:50.668Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Board.h",
-              "DocumentMoniker": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Board.h",
-              "RelativeDocumentMoniker": "MySudoku\\Board.h",
-              "ToolTip": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\Board.h",
-              "RelativeToolTip": "MySudoku\\Board.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Play.h",
+              "DocumentMoniker": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Play.h",
+              "RelativeDocumentMoniker": "MySudoku\\Play.h",
+              "ToolTip": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Play.h",
+              "RelativeToolTip": "MySudoku\\Play.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-12-02T01:25:30.934Z"
+              "WhenOpened": "2026-12-04T08:59:29.003Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MySudoku.cpp",
-              "DocumentMoniker": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\MySudoku.cpp",
-              "RelativeDocumentMoniker": "MySudoku\\MySudoku.cpp",
-              "ToolTip": "D:\\CodeNoAI\\csci103-lab-final-project----sudoku\\MySudoku\\MySudoku\\MySudoku.cpp",
-              "RelativeToolTip": "MySudoku\\MySudoku.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Play.cpp",
+              "DocumentMoniker": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Play.cpp",
+              "RelativeDocumentMoniker": "MySudoku\\Play.cpp",
+              "ToolTip": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\Play.cpp",
+              "RelativeToolTip": "MySudoku\\Play.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-02T01:22:53.195Z"
+              "WhenOpened": "2026-12-04T09:00:21.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MySudoku.cpp",
+              "DocumentMoniker": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\MySudoku.cpp",
+              "RelativeDocumentMoniker": "MySudoku\\MySudoku.cpp",
+              "ToolTip": "D:\\CodeNoAI\\Sudoku\\MySudoku\\MySudoku\\MySudoku.cpp",
+              "RelativeToolTip": "MySudoku\\MySudoku.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T01:22:53.195Z",
+              "EditorCaption": ""
             }
           ]
         }

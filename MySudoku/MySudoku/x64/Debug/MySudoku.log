@@ -1,3 +1,4 @@
-﻿  Board.cpp
-D:\CodeNoAI\MySudoku\MySudoku\Board.cpp(12,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
-  MySudoku.vcxproj -> D:\CodeNoAI\MySudoku\x64\Debug\MySudoku.exe
+﻿  MySudoku.cpp
+  Play.cpp
+  Generating Code...
+  MySudoku.vcxproj -> D:\CodeNoAI\Sudoku\MySudoku\x64\Debug\MySudoku.exe

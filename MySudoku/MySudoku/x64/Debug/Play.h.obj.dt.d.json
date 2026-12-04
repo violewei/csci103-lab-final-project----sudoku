@@ -1,10 +1,10 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "d:\\codenoai\\mysudoku\\mysudoku\\play.h",
+        "Source": "d:\\codenoai\\sudoku\\mysudoku\\mysudoku\\play.h",
         "ProvidedModule": "",
         "Includes": [
-            "d:\\codenoai\\mysudoku\\mysudoku\\board.h"
+            "d:\\codenoai\\sudoku\\mysudoku\\mysudoku\\board.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

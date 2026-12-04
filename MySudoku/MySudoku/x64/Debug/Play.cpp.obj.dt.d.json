@@ -1,7 +1,7 @@
 {
     "Version": "1.2",
     "Data": {
-        "Source": "d:\\codenoai\\mysudoku\\mysudoku\\play.cpp",
+        "Source": "d:\\codenoai\\sudoku\\mysudoku\\mysudoku\\play.cpp",
         "ProvidedModule": "",
         "Includes": [
             "d:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\iostream",
@@ -128,8 +128,8 @@
             "d:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\clocale",
             "c:\\program files (x86)\\windows kits\\10\\include\\10.0.26100.0\\ucrt\\locale.h",
             "d:\\program files\\microsoft visual studio\\18\\community\\vc\\tools\\msvc\\14.51.36231\\include\\ostream",
-            "d:\\codenoai\\mysudoku\\mysudoku\\play.h",
-            "d:\\codenoai\\mysudoku\\mysudoku\\board.h"
+            "d:\\codenoai\\sudoku\\mysudoku\\mysudoku\\play.h",
+            "d:\\codenoai\\sudoku\\mysudoku\\mysudoku\\board.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
