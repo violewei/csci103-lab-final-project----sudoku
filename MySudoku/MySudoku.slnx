@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MySudoku/MySudoku.vcxproj" Id="368879b6-da68-4e07-bd91-8927101ea86b" />
+</Solution>
